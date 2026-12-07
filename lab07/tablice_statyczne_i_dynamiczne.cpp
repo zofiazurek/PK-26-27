@@ -158,7 +158,7 @@ int main() {
     cout << "=== Statyczna tablica 1D ===" << endl;
 
     int staticArr1D[5] = { 1, 2, 3, 4, 5 };  // zwykla statyczna tablica
-
+ir
     cout << "Przed modifyStatic1D: ";
     printStatic1D(staticArr1D, 5);           // przekazanie do funkcji (tylko wypisanie)
 
